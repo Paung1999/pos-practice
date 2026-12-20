@@ -10,7 +10,7 @@ export default function Receipt({sale}: ReceiptProps){
 
     return(
         <div className={'receipt w-[80mm] p-4 font-mono text-sm'}>
-            <p className={'text-center font-bold'}>POS Store B</p>
+            <p className={'text-center font-bold'}>POS Store P</p>
             <p className={'text-center'}>{sale.date.toLocaleDateString()}</p>
             <p className={'text-center mb-4'}>Receipt #{sale.id}</p>
 
